@@ -8,5 +8,6 @@
 |Web Accessibility Initiative|https://www.w3.org/WAI/|"Strategies, standards, and supporting resources to help you make the Web more accessible to people with disabilities."|
 |How People with Disabilities Are Using AI to Improve Their Lives|https://www.pbs.org/wgbh/nova/article/people-with-disabilities-use-ai-to-improve-their-lives/|Looking into the use of AI to assist those with disabilities overcome both physical and cognitive challenges|
 |Accessibility Inovation|https://www.microsoft.com/en-us/accessibility/innovation#coreui-banner-w8w4v2v|Microsoft Accessibility Resources|
-
+|Designing Generative AI to Work for People with Disabilities|https://hbr.org/2023/08/designing-generative-ai-to-work-for-people-with-disabilities|"Generative AI has the potential to help individuals with disabilities find and excel in jobs. This article discusses those benefits and how companies can build inclusivity into the design of this technology."|
+|Humanity should get the best from AI, not the worst - UN disability rights expert|https://www.ohchr.org/en/stories/2022/05/humanity-should-get-best-ai-not-worst-un-disability-rights-expert|Looks into the outbreak of AI and new technologies, but also how they have been somewhat discriminatory towards those with disabilities. |
 
