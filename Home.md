@@ -4,7 +4,7 @@
 
 ### - [Source Documentation](https://github.com/dthomsen116/Capstone23-24/wiki/Sources)
 
-### - [Mind Map](https://miro.com/app/board/uXjVMo_PI9I=/?share_link_id=997801669706)
+### - [Mind Map](https://github.com/dthomsen116/Capstone23-24/wiki/Mind-Map)
 
 ### []()
 ### []()
