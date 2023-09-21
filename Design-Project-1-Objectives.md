@@ -4,6 +4,6 @@ Milestone has a brief paragraph or two that discusses the Milestone at a very hi
 ## Content
 Objectives
 Multiple Discrete tasks (your choice)
-Demonstration
+Demonstration - pilot test/sandbox evironment - ProxMox
 
 ## 
