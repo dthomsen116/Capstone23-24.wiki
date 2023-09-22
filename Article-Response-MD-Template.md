@@ -33,9 +33,7 @@
 
 ---
 
-**David Thomsen**
-[Date]
-
+**David Thomsen** -- [9/22/23]
 
 
 
