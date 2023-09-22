@@ -4,9 +4,9 @@
 
 ## Summary Table:
 
-| Disability | Software | What it aims to solve | Link | Tested? | OS |
+| Disability | Software | What is it/What does it do | Link | Tested? | OS |
 |------------|----------|-----------------------|------|---------|----|
-||||||
+| Visually Impaired | Vojtux | A Linux Distro designed to work with Visually Impaired users.|[[Article](https://opensource.com/article/22/9/linux-visually-impaired-users)] -- [[Github](https://github.com/vojtapolasek/vojtux)]|Not Yet|Linux - Fedora|
 ||||||
 ||||||
 ||||||
