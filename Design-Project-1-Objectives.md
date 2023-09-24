@@ -38,17 +38,16 @@ Before going into the build doc, I would like to state what the objectives of th
 
 ---
 
-### VPN
+### VPN/Remote Connection to the server
+This part I struggled with and had gone through a few different options:
+
+- Windows built in VPN to a virtual machine installed on the plex -- This worked alright short-term, but was not near the ideal outcome and took much work for a sub-par outcome
+- Wireguard P2P -- This was a possible option and one that was recommended by friends running a plex with this as their remote connection option. I had issues with this personally but believe with a bit more trial and error I could have made this work
+-OpenVPN P2P -- I had tried this as I am familiar with this interface and hoped it would be slightly better than the wireguard-install* 
+
+With this, I had decided on [openvpn](https://openvpn.net/) which was what the school was using for the exact same purpose, remote connection to campus internet. I was able to find a step-by-step of the process [here](https://www.youtube.com/watch?v=m4i_kkx50lw). In this video, he walks through the creation of a container within ProxMox, as well as configuring it, and running the install-scripts. I followed this video pretty much exactly with a couple of minor tweaks and it had worked much more smoothly than the attempted wireguard install. 
+
+> \* A note: Early into looking into this, I found two scripts dedicated to easily installing and configuring both [WireGuard](https://github.com/angristan/wireguard-install) and [OpenVPN](https://github.com/angristan/openvpn-install), and used them. This was also mentioned in the video but wanted to link them here as well. 
 
 
 
-
-
-## Content
-Objectives
-Multiple Discrete tasks (your choice)
-Demonstration - pilot test/sandbox evironment - ProxMox
-
-## 
-https://github.com/angristan/openvpn-install // openvpn-install tool
-https://www.youtube.com/watch?v=m4i_kkx50lw // openvpn install
