@@ -1,9 +1,8 @@
 # Intro
 This milestone I chose to set up was inspired a bit by [SYS-350](https://github.com/dthomsen116/SYS-350) and I decided to create a virtual environment in which I would be able to test different applications and software. Along with this server brought a bit of trial and error learning the [ProxMox](https://www.proxmox.com/en/) interface, however, it was relatively straight forward and I have included a mini-build doc of the server I put together and my plans with it. 
 
-## Objectives:
+# Objectives:
 Before going into the build doc, I would like to state what the objectives of this project are:
- 
 
 - [x] Research different tools, applications, services, etc. and begin a running [database](https://github.com/dthomsen116/Capstone23-24/wiki/Database) of this information
 > (Started but havent been able to test anything yet)
@@ -12,11 +11,11 @@ Before going into the build doc, I would like to state what the objectives of th
 - [x] Create a [P2P VPN Tunnel](https://github.com/dthomsen116/Capstone23-24/wiki/Design-Project-1-Objectives/#VPN) so that it would be operational for Virtualization so that with my laptop I am able to access and work on the server remotely
 - [x] Create a working environment that can be utilized for sandboxing
 
-## Build Doc
+# Build Doc
 
 ---
 
- ### ProxMox
+ ## ProxMox
 > #### Hardware:
 > I wanted this server to not only have enough storage to create a single desktop, but an entire virtual environment.
 > ```
@@ -32,7 +31,7 @@ Before going into the build doc, I would like to state what the objectives of th
 
 ---
 
-> #### Install: 
+> ### Install: 
 > The actual [install for ProxMox](https://www.proxmox.com/en/proxmox-virtual-environment/get-started) was relatively simple. It was an ISO installation which needed to be turned into a bootable image, then used to boot the PC. Once it was booted and I was able to access it remotely, I was met with the following interface:
 
 > ![image](https://github.com/dthomsen116/Capstone23-24/assets/71229951/78657df7-05f4-45fc-b2e7-09ba248ecfff)
@@ -41,7 +40,7 @@ Before going into the build doc, I would like to state what the objectives of th
 
 ---
 
-### Host Creation
+## Host Creation
 
 Once the server was up and running, I had to set up a few background configurations and management, then I was able to create my first virtual machine. This was just a basic ubuntu server VM I used to test the abilities of the ProxMox. I had wanted to test out the host creation by making a mincraft server, as that was a simple project and had allowed me to work with forwarding ports through the server/firewall using NAT configurations within my router as well as local firewall rules on the machine. This had worked without any issues so I was able to move on to the VPN Tunnel. 
 
@@ -49,7 +48,7 @@ Once the server was up and running, I had to set up a few background configurati
 
 ---
 
-### VPN/Remote Connection to the server
+## VPN/Remote Connection to the server
 This part I struggled with and had gone through a few different options:
 
 - Windows built in VPN to a virtual machine installed on the plex -- This worked alright short-term, but was not near the ideal outcome and took much work for a sub-par outcome
@@ -61,11 +60,11 @@ With this, I had decided on [openvpn](https://openvpn.net/) which was what the s
 > \* A note: Early into looking into this, I found two scripts dedicated to easily installing and configuring both [WireGuard](https://github.com/angristan/wireguard-install) and [OpenVPN](https://github.com/angristan/openvpn-install), and used them. This was also mentioned in the video but wanted to link them here as well. 
 ---
 
-### Demonstration
+## Demonstration
 
 The demonstration is going to be the most simple way to show off all of the objectives in one; Connect to the ProxMox Server from outside of my home network and create a desktop made for accessibility that can be the subject of following tests or projects. 
 
-#### Connection to VPN
+### Connection to VPN
 <p>
 <img src="https://github.com/dthomsen116/Capstone23-24/assets/71229951/87e9283d-4e69-4a5c-944e-23306a3ff96a" alt="VPN" width="400"/>
 </p>
@@ -73,12 +72,12 @@ The demonstration is going to be the most simple way to show off all of the obje
 <img src="https://github.com/dthomsen116/Capstone23-24/assets/71229951/20ad5cf9-a64b-4f94-8992-fa8f39bbf701" alt="VPN" width="400"/>
 
 
-#### Connection to server from OpenVPN
+### Connection to server from OpenVPN
 
 <img src="https://github.com/dthomsen116/Capstone23-24/assets/71229951/2ab0241d-d78e-4ab9-85b2-bb0dcb53e4c7" alt="ProxCon" width="400"/>
 
 
-#### Create a desktop for Tool Sandboxing
+### Create a desktop for Tool Sandboxing
 
 
 <p>
