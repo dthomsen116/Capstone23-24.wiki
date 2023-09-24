@@ -58,6 +58,14 @@ The demonstration is going to be the most simple way to show off all of the obje
 
 #### Connection to VPN
 
+<img src="https://github.com/dthomsen116/Capstone23-24/assets/71229951/9dd1dc04-c416-43fe-a425-1132181201b4" alt="Bonzo" width="150"/>
+<img src="https://github.com/dthomsen116/Capstone23-24/assets/71229951/9dd1dc04-c416-43fe-a425-1132181201b4" alt="Bonzo" width="150"/>
+<img src="https://github.com/dthomsen116/Capstone23-24/assets/71229951/9dd1dc04-c416-43fe-a425-1132181201b4" alt="Bonzo" width="150"/>
+<img src="https://github.com/dthomsen116/Capstone23-24/assets/71229951/9dd1dc04-c416-43fe-a425-1132181201b4" alt="Bonzo" width="150"/>
+
+
+
+
 > ![image](https://github.com/dthomsen116/Capstone23-24/assets/71229951/87e9283d-4e69-4a5c-944e-23306a3ff96a)
 
 > ![image](https://github.com/dthomsen116/Capstone23-24/assets/71229951/20ad5cf9-a64b-4f94-8992-fa8f39bbf701)
@@ -73,7 +81,7 @@ The demonstration is going to be the most simple way to show off all of the obje
 
 ![image](https://github.com/dthomsen116/Capstone23-24/assets/71229951/83923b09-785d-480d-8dd7-9f774217236a)
 
-> Creating a Windows 10 machine was a bit more work than just booting the ISO and having it update. I had to include the additional media of the windows drivers (included in CD DRIVE ide0). These were necessary for installing the necessary drivers for the computer to function
+> Creating a Windows 10 machine was a bit more work than just booting the ISO and having it update. I had to include the additional media of the windows drivers (included in CD DRIVE ide0). These were necessary for installing the necessary drivers for the computer to function. [Here](https://poweradm.com/install-windows-proxmox-vm/) is the source I used for installation. 
 
 
 
