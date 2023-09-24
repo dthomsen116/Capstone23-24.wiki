@@ -41,6 +41,14 @@ Before going into the build doc, I would like to state what the objectives of th
 
 ---
 
+### Host Creation
+
+Once the server was up and running, I had to set up a few background configurations and management, then I was able to create my first virtual machine. This was just a basic ubuntu server VM I used to test the abilities of the ProxMox. I had wanted to test out the host creation by making a mincraft server, as that was a simple project and had allowed me to work with forwarding ports through the server/firewall using NAT configurations within my router as well as local firewall rules on the machine. This had worked without any issues so I was able to move on to the VPN Tunnel. 
+
+![image](https://github.com/dthomsen116/Capstone23-24/assets/71229951/cc896a59-cf8c-4b8e-86c0-ceebb78be003)
+
+---
+
 ### VPN/Remote Connection to the server
 This part I struggled with and had gone through a few different options:
 
@@ -51,6 +59,7 @@ This part I struggled with and had gone through a few different options:
 With this, I had decided on [openvpn](https://openvpn.net/) which was what the school was using for the exact same purpose, remote connection to campus internet. I was able to find a step-by-step of the process [here](https://www.youtube.com/watch?v=m4i_kkx50lw). In this video, he walks through the creation of a container within ProxMox, as well as configuring it, and running the install-scripts. I followed this video pretty much exactly with a couple of minor tweaks and it had worked much more smoothly than the attempted wireguard install. 
 
 > \* A note: Early into looking into this, I found two scripts dedicated to easily installing and configuring both [WireGuard](https://github.com/angristan/wireguard-install) and [OpenVPN](https://github.com/angristan/openvpn-install), and used them. This was also mentioned in the video but wanted to link them here as well. 
+---
 
 ### Demonstration
 
