@@ -57,29 +57,27 @@ With this, I had decided on [openvpn](https://openvpn.net/) which was what the s
 The demonstration is going to be the most simple way to show off all of the objectives in one; Connect to the ProxMox Server from outside of my home network and create a desktop made for accessibility that can be the subject of following tests or projects. 
 
 #### Connection to VPN
+<p>
+<img src="https://github.com/dthomsen116/Capstone23-24/assets/71229951/87e9283d-4e69-4a5c-944e-23306a3ff96a" alt="VPN" width="400"/>
+</p>
 
-<img src="https://github.com/dthomsen116/Capstone23-24/assets/71229951/9dd1dc04-c416-43fe-a425-1132181201b4" alt="Bonzo" width="150"/>
-<img src="https://github.com/dthomsen116/Capstone23-24/assets/71229951/9dd1dc04-c416-43fe-a425-1132181201b4" alt="Bonzo" width="150"/>
-<img src="https://github.com/dthomsen116/Capstone23-24/assets/71229951/9dd1dc04-c416-43fe-a425-1132181201b4" alt="Bonzo" width="150"/>
-<img src="https://github.com/dthomsen116/Capstone23-24/assets/71229951/9dd1dc04-c416-43fe-a425-1132181201b4" alt="Bonzo" width="150"/>
+<img src="https://github.com/dthomsen116/Capstone23-24/assets/71229951/20ad5cf9-a64b-4f94-8992-fa8f39bbf701" alt="VPN" width="400"/>
 
-
-
-
-> ![image](https://github.com/dthomsen116/Capstone23-24/assets/71229951/87e9283d-4e69-4a5c-944e-23306a3ff96a)
-
-> ![image](https://github.com/dthomsen116/Capstone23-24/assets/71229951/20ad5cf9-a64b-4f94-8992-fa8f39bbf701)
 
 #### Connection to server from OpenVPN
 
-![image](https://github.com/dthomsen116/Capstone23-24/assets/71229951/2ab0241d-d78e-4ab9-85b2-bb0dcb53e4c7)
+<img src="https://github.com/dthomsen116/Capstone23-24/assets/71229951/2ab0241d-d78e-4ab9-85b2-bb0dcb53e4c7" alt="ProxCon" width="400"/>
 
 
 #### Create a desktop for Tool Sandboxing
 
-![image](https://github.com/dthomsen116/Capstone23-24/assets/71229951/1b0e545e-dedd-499a-b544-c3a8d4723242)
 
-![image](https://github.com/dthomsen116/Capstone23-24/assets/71229951/83923b09-785d-480d-8dd7-9f774217236a)
+<p>
+<img src="https://github.com/dthomsen116/Capstone23-24/assets/71229951/1b0e545e-dedd-499a-b544-c3a8d4723242" alt="Create" width="500"/>
+</p>
+
+<img src="https://github.com/dthomsen116/Capstone23-24/assets/71229951/83923b09-785d-480d-8dd7-9f774217236a" alt="Resouces" width="500"/>
+
 
 > Creating a Windows 10 machine was a bit more work than just booting the ISO and having it update. I had to include the additional media of the windows drivers (included in CD DRIVE ide0). These were necessary for installing the necessary drivers for the computer to function. [Here](https://poweradm.com/install-windows-proxmox-vm/) is the source I used for installation. 
 
