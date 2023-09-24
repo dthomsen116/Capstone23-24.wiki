@@ -93,5 +93,10 @@ The demonstration is going to be the most simple way to show off all of the obje
 <img src="https://github.com/dthomsen116/Capstone23-24/assets/71229951/2fbb7298-5851-4d8d-ad2a-76e5afb2ecca" alt="Desktop" width="500"/>
 
 
+---
 
+# Moving Forward:
 
+- Work on improving and collecting different tools to add to the database. 
+- Work on testing out these tools and applications
+- Look into hardware that can also be applied and include it in the database. 
