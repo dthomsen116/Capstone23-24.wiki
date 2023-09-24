@@ -81,6 +81,8 @@ The demonstration is going to be the most simple way to show off all of the obje
 
 > Creating a Windows 10 machine was a bit more work than just booting the ISO and having it update. I had to include the additional media of the windows drivers (included in CD DRIVE ide0). These were necessary for installing the necessary drivers for the computer to function. [Here](https://poweradm.com/install-windows-proxmox-vm/) is the source I used for installation. 
 
+<img src="https://github.com/dthomsen116/Capstone23-24/assets/71229951/2fbb7298-5851-4d8d-ad2a-76e5afb2ecca" alt="Desktop" width="500"/>
+
 
 
 
