@@ -4,9 +4,9 @@ This milestone I chose to set up was inspired a bit by [SYS-350](https://github.
 ## Objectives:
 Before going into the build doc, I would like to state what the objectives of this project are:
  
-- [x] Source Hardware and build the Physical PC that would be needed for the [ProxMox Host](https://github.com/dthomsen116/Capstone23-24/wiki/Design-Project-1-Objectives/#proxmox)
-- [x] Install and Manage the ProxMox server so that it would be operational for Virtualization
-- [x] Create a P2P VPN tunnel so that with my laptop I am able to access and work on the server remotely
+- [x] Source Hardware and build the Physical PC that would be needed for the ProxMox Host
+- [x] Install and Manage the [ProxMox server](https://github.com/dthomsen116/Capstone23-24/wiki/Design-Project-1-Objectives/#proxmox) so that it would be operational for Virtualization
+- [x] Create a [P2P VPN Tunnel](https://github.com/dthomsen116/Capstone23-24/wiki/Design-Project-1-Objectives/#VPN) so that it would be operational for Virtualization so that with my laptop I am able to access and work on the server remotely
 - [x] Create a working environment that can be utilized for sandboxing
 
 ## Build Doc
