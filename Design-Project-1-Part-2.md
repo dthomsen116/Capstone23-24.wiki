@@ -34,3 +34,23 @@ This is by no means the final step, and will likely be much more complicated tha
 
 The next steps of moving forward is focusing on the creation of a deliverable for the upcoming project deadline. I believe this will likely be a video describing the environments I have set up within the ProxMox server, as well as the Database of tools that will be implemented in the future. 
 
+## Deliverable 1 - Design Project 1 in GitHub: Wiki
+
+- [x] Design Project 1 page
+- [ ] Deliverable Statement
+- [ ] Objectives
+- [ ] References
+- [ ] Link to your Github Project Board
+
+## Deliverable 2 - Design Project 1 in GitHub: Project Board 
+
+- [ ] Kanban Project Board
+- [ ] Includes Milestone(s) for your Design Project 1 with key goals and assign them to your project
+- [ ] Includes Issues - (which are actually specific tasks)- for each Milestone.  Assign these to your Milestone and Project and track them through cards in your project board
+
+## Deliverable 3 - Demonstration/Presentation 
+- [ ] An overview of the design project objectives
+- [ ] Your final progress against these objectives
+- [ ] Any goals or objectives that were unmet.
+- [ ] A hands on demonstration/presentation that shows how you met these objectives 
+- [x] Lastly, discuss any adjustments you will make to your topic based upon this project or sprint.
