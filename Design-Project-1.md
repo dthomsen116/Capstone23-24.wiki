@@ -92,9 +92,4 @@ The demonstration is going to be the most simple way to show off all of the obje
 
 ---
 
-# Moving Forward:
-
-- Work on improving and collecting different tools to add to the database. 
-- Look into the default accessibility settings within windows, as well as different distributions of linux. I also plan to use a Mac laptop to explore the Mac OS as creating a Mac VM is quite difficult as well as questionably legal. 
-- Work on testing out these tools and applications
-- Look into hardware that can also be applied and include it in the database. 
+# Moving Forward -- [CLICK HERE](https://github.com/dthomsen116/Capstone23-24/wiki/Design-Project-1-Part-2)
