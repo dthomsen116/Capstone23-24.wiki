@@ -8,6 +8,4 @@
 
 ### - [Database Gitbook](https://github.com/dthomsen116/Capstone23-24/tree/db)
 
-### - [Database Github Page](https://github.com/dthomsen116/Capstone23-24/wiki/Database)
-
 ### - [Milestones](https://github.com/dthomsen116/Capstone23-24)
