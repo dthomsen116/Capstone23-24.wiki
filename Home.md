@@ -12,5 +12,6 @@ This capstone project is driven by my commitment to advancing accessibility and 
 - [Mind Map](https://github.com/dthomsen116/Capstone23-24/wiki/Mind-Map)
 - [Database Gitbook](https://github.com/dthomsen116/Capstone23-24/tree/db)
 - [Milestones](https://github.com/dthomsen116/Capstone23-24)
+- [Project Board](https://github.com/users/dthomsen116/projects/4)
 
 Explore the sections above to access valuable resources and information related to the capstone project.
