@@ -13,4 +13,4 @@ This capstone project is driven by my commitment to advancing accessibility and 
 - [Database Gitbook](https://github.com/dthomsen116/Capstone23-24/tree/db)
 - [Milestones](https://github.com/dthomsen116/Capstone23-24)
 
-Explore the sections above to access valuable resources and information related to our capstone project. Together, we can make a difference in accessibility and inclusivity.
+Explore the sections above to access valuable resources and information related to the capstone project.
