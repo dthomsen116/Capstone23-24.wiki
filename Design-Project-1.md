@@ -89,6 +89,11 @@ The demonstration is going to be the most simple way to show off all of the obje
 
 <img src="https://github.com/dthomsen116/Capstone23-24/assets/71229951/2fbb7298-5851-4d8d-ad2a-76e5afb2ecca" alt="Desktop" width="500"/>
 
+> Creating a Virtual Mac was quite a lot of work and was a lot of trial and error. Using [this video](https://www.youtube.com/watch?v=68R2SdbFj-8) and a legal copy of Mac Sonoma OS, I was able to get a desktop up and running.
+
+![image](https://github.com/dthomsen116/Capstone23-24/assets/71229951/69ae5423-efc2-4adb-99ec-32212641899e)
+
+
 
 ---
 
