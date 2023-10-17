@@ -5,7 +5,7 @@ This direction also allows for a more straightforward path and plan, rather than
 
 # Expected Process:
 
-## Step 1: Create a running list of the top accessibility applications or tools for specific disabilities
+## Step 1: Create a running database of the top accessibility applications or tools for specific disabilities
 
 This step mainly involves researching and databasing these tools in order to understand better how they work and how securely they work. I plan to split these tools up based on their target audience. This will likely include applications/tools created for (but not limited to) people who are varying levels of blind or deaf, people who have physical/motor disabilities, and people who are cognitively impaired.  
 
